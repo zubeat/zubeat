@@ -45,6 +45,7 @@ There is no server behind it and nothing to sign up for. Your playlists, your hi
 <tr><td width="170"><b>In the car and on the go</b></td><td>Android Auto, Bluetooth and headset buttons, notification and lock screen, home screen widget.</td></tr>
 <tr><td width="170"><b>On the computer</b></td><td>Media keys, tray icon, mini player, drag to reorder.</td></tr>
 <tr><td width="170"><b>The same everywhere</b></td><td>Playlists, saved songs, stations and history stay the same on phone and computer, within seconds, through your own Google Drive, if you like. The music itself is never uploaded.</td></tr>
+<tr><td width="170"><b>Continue here</b></td><td>Leave the computer and take the music with you: your phone shows what the computer plays, and one tap goes on with it from the same moment, while the computer stops. The other way round too.</td></tr>
 <tr><td width="170"><b>Backed up</b></td><td>The same Google Drive keeps a copy of everything but the music, continuously, and a version for each of the last seven days.</td></tr>
 <tr><td width="170"><b>Always up to date</b></td><td>Zubeat updates itself, and so does the part that talks to YouTube.</td></tr>
 </table>
